@@ -1,0 +1,6 @@
+
+
+
+def suma(self, a: int, b: int) -> int:
+        return a + b;
+
